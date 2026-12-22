@@ -1,0 +1,27 @@
+# 严禁提交任何密钥文件
+.env
+key.env
+*.env
+!.env.example
+
+# Python 运行与虚拟环境产物
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# 本地日志与临时数据库
+logs/
+*.log
+*.db
+.DS_Store
+.vscode/
+
+# 本地个人复习工具（不上传至 GitHub）
+docs/code_viewer.html
+docs/INTERVIEW_WALKTHROUGH.md
